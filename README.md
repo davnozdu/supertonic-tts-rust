@@ -1,5 +1,7 @@
 # Supertonic Rust
 
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-EA4AAA?logo=github&logoColor=white)](https://github.com/sponsors/davnozdu)
+
 A from-scratch rewrite of the Supertonic TTS Android engine, focused on
 **speed**, **ё-restoration**, and **stress marks for Russian**.
 
@@ -103,3 +105,13 @@ CI builds debug APKs on every push — see `.github/workflows/ci.yml`.
 ## License
 
 Apache 2.0, matching the upstream `DevGitPit/supertonic-android`.
+
+## Поддержать проект
+
+Проект делается один, в свободное время и бесплатно. Если он сэкономил вам время —
+можно отблагодарить:
+
+- **GitHub Sponsors**: https://github.com/sponsors/davnozdu — разово или ежемесячно
+- **PayPal**: https://paypal.me/davnozdu
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-EA4AAA?logo=github&logoColor=white)](https://github.com/sponsors/davnozdu)
